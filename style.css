@@ -1,17 +1,33 @@
+:root {
+    --color-accent: #d88f43;
+    --color-brown: #7a5349;
+    --color-white: #fff;
+}
+
 body {
     background-image: url(TurkBg.png);
     background-repeat: repeat-y;
     background-size: 100% auto;
     background-position: calc(50% + 0.5vw) top;
     background-attachment: scroll;
-    
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.hero,
+.information,
+.Schedule,
+.menu {
+    scroll-margin-top: 100px;
 }
 
 h1{
     font-family: "the-seasons", sans-serif;
 font-weight: 400;
 font-style: normal;
-color: #d88f43;
+color: var(--color-accent);
 }
 
 h2 {
@@ -59,8 +75,16 @@ background-color: #f1e6d3;
     font-family: "the-seasons", sans-serif;
 font-weight: 400;
 font-style: normal;
-color: #d88f43;
+color: var(--color-accent);
 font-size: 170%;
+}
+
+.card h4 {
+    font-family: "the-seasons", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: var(--color-accent);
+    font-size: 170%;
 }
 
 @media (min-width: 992px) {
@@ -120,8 +144,8 @@ font-size: 170%;
 }
 
 .topic-table th {
-  background-color: #7a5349;
-  color: #d88f43;
+  background-color: var(--color-brown);
+  color: var(--color-accent);
 }
 
 
@@ -130,20 +154,28 @@ font-size: 170%;
 /* footer styling */
 
 .footer {
-    background-color: #7a5349;
+    background-color: var(--color-brown);
     text-align: center;
     margin-top: 10%;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
 }
 
 .footer h3, h4 {
-    color: white;
+    color: var(--color-white);
     margin-bottom: 0;
     padding: 5px;
 }
 
+.turkeytalk {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
 /* Navbar */
 .navbar {
-    background-color: #7a5349;
+    background-color: var(--color-brown);
     position: sticky;
     top: 0;
     z-index: 1030;
@@ -171,7 +203,7 @@ font-size: 170%;
 }
 
 .nav-link {
-    color: white;
+    color: var(--color-white);
     font-size: 18px;
     font-weight: 600;
     transition: color 0.3s ease;
@@ -194,6 +226,12 @@ font-style: normal;
     box-shadow: none !important;
 }
 
+/* Menu row */
+.menu > .row {
+    margin-left: 15%;
+    margin-right: 15%;
+}
+
 /* Mobile navigation */
 @media (max-width: 991px) {
     .navbar-nav {
@@ -206,3 +244,6 @@ font-style: normal;
     }
 }
 
+.turkeyTalk {
+    margin-left: 15%;
+}
