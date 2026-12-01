@@ -19,6 +19,7 @@ h2 {
 font-weight: 400;
 font-style: normal;
 font-size: 300%;
+text-align: center;
 }
 
 .hero {
@@ -49,11 +50,9 @@ color: black;
 }
 
 .card {
-    margin-left: 10%;
     box-shadow: 15px 15px 15px 0px rgba(0, 0, 0, 0.35);
 border-radius: 17px;
 background-color: #f1e6d3;
-width: 35%;
 }
 
 .card h5 {
@@ -78,15 +77,52 @@ font-size: 170%;
     margin-left: 10%;
 }
 
-.googleMap iframe {
+.googleMap {
+    display: block;
     width: 100%;
+    max-width: 100%;
     border-radius: 0.25rem;
 }
 
 
+.genCard {
+    min-width: 0;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
 
 
+/* table styling starts here */
 
+
+.topic-table {
+  width: 70%;
+  border-collapse: collapse;
+  margin-left: 15%;
+}
+
+.topic-table th,
+.topic-table td {
+  border: 1px solid black;
+  padding: 12px;
+  text-align: left;
+}
+
+.topic-table th:first-child,
+.topic-table td:first-child {
+  width: 25%;
+}
+
+.topic-table th:last-child,
+.topic-table td:last-child {
+  width: 75%;
+}
+
+.topic-table th {
+  background-color: #7a5349;
+  color: #d88f43;
+}
 
 
 
@@ -108,14 +144,25 @@ font-size: 170%;
 /* Navbar */
 .navbar {
     background-color: #7a5349;
-    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+    min-height: 85px;
+    padding: 0 10px;
+}
+
+.navbar-brand {
+    margin: 0;
+    padding: 0;
 }
 
 /* Logo */
 .nav-logo {
-    height: 65px;
+    display: block;
+    height: 85px;
     width: auto;
     object-fit: contain;
+    margin-left: 0;
 }
 
 /* Navigation links */
@@ -158,3 +205,4 @@ font-style: normal;
         text-align: right;
     }
 }
+
