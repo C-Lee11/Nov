@@ -2,6 +2,8 @@
     --color-accent: #d88f43;
     --color-brown: #7a5349;
     --color-white: #fff;
+    --color-cream: #f1e6d3;
+    --color-dark: #30251f;
 }
 
 body {
@@ -68,7 +70,7 @@ color: black;
 .card {
     box-shadow: 15px 15px 15px 0px rgba(0, 0, 0, 0.35);
 border-radius: 17px;
-background-color: #f1e6d3;
+background-color:var(--color-cream);
 }
 
 .card h5 {
@@ -106,6 +108,7 @@ font-size: 170%;
     width: 100%;
     max-width: 100%;
     border-radius: 0.25rem;
+    border: 0;
 }
 
 
@@ -161,7 +164,7 @@ font-size: 170%;
     margin-left: calc(50% - 50vw);
 }
 
-.footer h3, h4 {
+.footer h3, .footer h4 {
     color: var(--color-white);
     margin-bottom: 0;
     padding: 5px;
@@ -246,4 +249,10 @@ font-style: normal;
 
 .turkeyTalk {
     margin-left: 15%;
+}
+
+p {
+    font-family: "warbler-banner", sans-serif;
+font-weight: 400;
+font-style: normal;
 }
